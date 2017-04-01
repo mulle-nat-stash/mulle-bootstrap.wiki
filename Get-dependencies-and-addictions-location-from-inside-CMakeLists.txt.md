@@ -10,10 +10,10 @@ project( foo)
 
 cmake_minimum_required( VERSION 3.7)
 
-execute_process( COMMAND mulle-bootstrap flags -m dependencies
+execute_process( COMMAND mulle-bootstrap paths -m dependencies
                  WORKING_DIRECTORY "${PROJECT_SOURCE_DIR}"
                  OUTPUT_VARIABLE DEPENDENCIES_DIR)
-execute_process( COMMAND mulle-bootstrap flags -m addictions
+execute_process( COMMAND mulle-bootstrap paths -m addictions
                  WORKING_DIRECTORY "${PROJECT_SOURCE_DIR}"
                  OUTPUT_VARIABLE ADDICTIONS_DIR)
 
