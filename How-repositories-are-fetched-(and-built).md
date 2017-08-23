@@ -3,7 +3,7 @@
 At it's core mulle-bootstrap does two things Fetching and Building. This
 article deals mainly with the **Fetch** aspect.
 
-![Fetch and Build](0-loop.png)
+![Fetch and Build](https://raw.githubusercontent.com/wiki/mulle-nat/mulle-bootstrap/fetch/0-loop.png)
 
 ## The Scenario
 
@@ -11,7 +11,7 @@ You experiment with adding "Foobie" as a dependency to your "Project". "Foobie"
 has a dependency on "Noobie". It doesn't really matter if you may or may not
 know about this dependency, as you will see shortly:
 
-![Scene](2-scene.png)
+![Scene](https://raw.githubusercontent.com/wiki/mulle-nat/mulle-bootstrap/fetch/2-scene.png)
 
 You initialize your repository with `mulle-bootstrap init`, which will
 create the `.bootstrap` folder for you. Then you place the dependency URL
@@ -42,7 +42,7 @@ echo "xcodebuild" > .bootstrap/Foobie.build/build_preferences
 When executing a fetch, **mulle-bootstrap** first trashes any previously
 generated `.bootstrap.auto` folder. Then it generates a new one.
 
-![Recreate .bootstrap.auto](3-create.png)
+![Recreate .bootstrap.auto](https://raw.githubusercontent.com/wiki/mulle-nat/mulle-bootstrap/fetch/3-create.png)
 
 The contents of `.bootstrap.auto` are combination of a `.bootstap.local` folder
 and your `.bootstrap` folder. The preference is for `.bootstrap.local`
@@ -65,7 +65,7 @@ From now `.bootstrap` is no longer used.
 The repositiories listed in `.bootstrap.auto/repositories` are cloned into a
 `stashes` folder (`.repos` in mulle-bootstrap versions < 3.0).
 
-![First Fetch](4-fetch.png)
+![First Fetch](https://raw.githubusercontent.com/wiki/mulle-nat/mulle-bootstrap/fetch/4-fetch.png)
 
 Notice that `Foobie` brought along it's own `.bootstrap` folder. It contains
 its own dependencies.
@@ -82,7 +82,7 @@ The refresh pass now picks up the `repositories` information from the
 `stashes/Foobie/.bootstrap` folder and incorporates it into the projects
 `.bootstrap.auto/repositories`.
 
-![First Refresh](5-refresh.png)
+![First Refresh](https://raw.githubusercontent.com/wiki/mulle-nat/mulle-bootstrap/fetch/5-refresh.png)
 
 Since Foobie depends on Noobie, it has been properly sorted on top of it.
 
@@ -95,7 +95,7 @@ Since Foobie depends on Noobie, it has been properly sorted on top of it.
 Since the `.bootstrap.auto/repositories` has changed, a second fetch pass is
 neccessary to clone the "Noobie" repository into `stashes`. :
 
-![Second Fetch](6-fetch.png)
+![Second Fetch](https://raw.githubusercontent.com/wiki/mulle-nat/mulle-bootstrap/fetch/6-fetch.png)
 
 As there is an existing clone of "Foobie" in `stashes`, it skips cloning "Foobie"
 again.
@@ -106,7 +106,7 @@ again.
 A second pass of refresh yields no changes to the `.bootstrap.auto/repositories`
 file, so the fetch/refresh cycle is done:
 
-![Second Refresh](7-refresh.png)
+![Second Refresh](https://raw.githubusercontent.com/wiki/mulle-nat/mulle-bootstrap/fetch/7-refresh.png)
 
 
 
@@ -116,7 +116,7 @@ Since all repostiories listed in `.bootstrap.auto/repositories` haven been
 fetched, it is now time to build the final `build_order`, which is just a
 simplified list of the repositories in the proper order:
 
-![Final](8-final.png)
+![Final](https://raw.githubusercontent.com/wiki/mulle-nat/mulle-bootstrap/fetch/8-final.png)
 
 Also now the information from the folders
 `./stashes/Noobie/.bootstrap/.Noobie.build` and
@@ -130,7 +130,7 @@ Also now the information from the folders
 The file `.bootstrap.auto/build_order` is consulted for the list and order of
 the repositories to build:
 
-![The Build](1-build.png)
+![The Build](https://raw.githubusercontent.com/wiki/mulle-nat/mulle-bootstrap/fetch/1-build.png)
 
 Each name is used to lookup the location of the source to build via
 `.bootstrap.repos`. So "Noobie" will find `../stashes/Noobie`.
@@ -139,6 +139,3 @@ Each name is used to lookup the location of the source to build via
 What happens then hasn't changed much from earlier versions, so please read
 [mulle-bootstrap: Understanding mulle-bootstrap](https://www.mulle-kybernetik.com/weblog/2016/mulle_bootstrap_how_it_works.html)
 for more details on what the build step does.
-
-
-
