@@ -76,7 +76,7 @@ Then the scenario reduces to the following table for the operations **inherit** 
 
 ## So where do the .build settings actually come from ?
 
-Remember that the contents of `.bootstrap.auto` are created by copying `.bootstrap.auto` and `.bootstrap.local`. Then other settings are **inherited** or **overridden** as shown on the pictures. The left diagram shows the order of steps. The right diagram gives a view on the filesystem:
+Remember that the contents of `.bootstrap.auto` are created by copying from `.bootstrap` and `.bootstrap.local`. Then other settings are **inherited** or **overridden** as shown on the pictures. The left diagram shows the order of steps. The right diagram gives a view on the filesystem:
 
 ![Settings inheritance chain](https://raw.githubusercontent.com/wiki/mulle-nat/mulle-bootstrap/copy/5-settings-chain.png)
 
