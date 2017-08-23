@@ -14,7 +14,7 @@ Add the absolute URL to your repositories:
 mulle-bootstrap settings -g -r -a repositories /home/nat/src/project
 ```
 
-If it is not a git repository, you must use a symlink:
+If it is not a git repository, you must use a symlink (see tips for more about symlinks):
 
 ```
 mulle-bootstrap settings -g -r -a repositories /home/nat/src/project;;;;symlink
