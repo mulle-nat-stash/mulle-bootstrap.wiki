@@ -27,6 +27,7 @@ This wiki (should) document the newest version of mulle-bootstrap.
 This will create a local clone only, by not using the -g option with settings:
 
 ```
+mulle-bootstrap -s init -n # if not already ...
 mulle-bootstrap settings -r -a embedded_repositories 'git@github.com/mulle-nat/mulle-bootstrap.wiki.git;wiki'
 mulle-bootstrap fetch
 ```
