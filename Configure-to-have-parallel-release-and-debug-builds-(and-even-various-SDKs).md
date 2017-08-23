@@ -1,4 +1,5 @@
-# dispense_style
+By default the `dependencies` folder is like a local `/usr/local` folder. But it can be configured differently, so you can have multiple SDK and configuration outputs (like for Release and Debug).
+This is done with the `dipense_style`.
 
 `mulle-bootstrap config "dipense_style" <style>`
 
@@ -8,7 +9,7 @@ The default is `none`.
 
 Everything is dispensed into the `dependencies` root, possibly overwriting previous results from other configurations and sdks:
 
-![none](1-none.svg)
+![none](https://raw.githubusercontent.com/wiki/mulle-nat/mulle-bootstrap/dispense_style/1-none.png)
 
 
 ### `auto`
@@ -25,14 +26,14 @@ Auto selects either `configuration` or `configuration-sdk` based on the followin
 
 "Release" configuration products are dispensed into the `dependencies` root. Every other configuration is placed into its own subdirectory of the same name. Multiple sdks will overwrite each other:
 
-![configuration](2-configuration.svg)
+![configuration](https://raw.githubusercontent.com/wiki/mulle-nat/mulle-bootstrap/dispense_style/2-configuration.png)
 
 
 ### `configuration-sdk`
 
 If the sdk is "Default" and the configuration is "Release", then everything is placed into the root directory. If the sdk is "Default", the configuration is placed into its own subdirectory of the same name. Otherwise every configuration/sdk pair is dispensed into its own subdirectory:
 
-![configuration-sdk](3-configuration-sdk.svg)
+![configuration-sdk](https://raw.githubusercontent.com/wiki/mulle-nat/mulle-bootstrap/dispense_style/3-configuration-sdk.png)
 
 
 ### `configuration-strict`
@@ -40,13 +41,13 @@ If the sdk is "Default" and the configuration is "Release", then everything is p
 
 Every configuration is placed into its own subdirectory of the same name. Multiple sdks will overwrite each other:
 
-![configuration-strict](4-configuration-strict.svg)
+![configuration-strict](https://raw.githubusercontent.com/wiki/mulle-nat/mulle-bootstrap/dispense_style/4-configuration-strict.png)
 
 ### `configuration-sdk-strict`
 
 Every configuration/sdk pair is dispensed into its own subdirectory:
 
-![configuration-sdk-strict](5-configuration-sdk-strict.svg)
+![configuration-sdk-strict](https://raw.githubusercontent.com/wiki/mulle-nat/mulle-bootstrap/dispense_style/5-configuration-sdk-strict.png)
 
 
 ## Xcode tip for `auto`
