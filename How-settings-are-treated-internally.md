@@ -17,10 +17,13 @@ mingw   | MinGW on Windows
 > In these examples it is assumed that you are on "OS X", whose simplified
 > **uname** is `darwin`
 
+## Settings are copied from .bootstrap to .bootstrap.auto
 
-### How copying works
+During the first phase of mulle-bootstrap changes to .bootstrap folders are detected and settings are copied from the various .bootstrap folders into a single .bootstrap.auto folder. This document explains this process in more detail.
 
-Asssume you have an empty folder `dst` and a folder `src` containing a setting. You want to copy a setting from `src` to `dst`.
+### How copying works generally
+
+Asssume you have an empty folder `dst` and a folder `src`, that contains a setting. You want to copy this setting from `src` to `dst`.
 
 
 #### Copy a generic setting
