@@ -61,23 +61,25 @@ Add the `.bootstrap` folder to git:
 git add .bootstrap
 ```
 
-Ignore all the other mulle-bootstrap related directories. This is done for
-you automatically during fetching.
+Ignore all the other mulle-bootstrap related directories by putting them into `.gitignore`.
+This is done for you by mulle-bootstrap automatically with the first fetch:
 
 ```
 cat <<EOF >> .gitignore
 .bootstrap.local/
 .bootstrap.auto/
-.repos/
+.bootstrap.repos/
 dependencies/
+addictions/
 build/.repos/
+stashes/
 ```
 
 
 ### mulle-bootstrap does not do what I want  ?
 
-If it's not working as expected, try to use some of the debug facilities,
-that are options to **mulle-bootstrap**
+If it's not working as expected, try to use some of the debug facilities.
+These are flags to give to **mulle-bootstrap**
 
 Option          | Description
 ----------------|-------------------------------
@@ -89,7 +91,7 @@ Option          | Description
 -tm             | Trace repositories content merging (dependency resolution)
 -te             | Trace execution of shell commands
 -V              | Tell make to build verbosely
--ld             | List functions as they are execute
+-ld             | List functions as they are executed
 
 
 ### I want to build with cmake just once
@@ -101,7 +103,7 @@ MULLE_BOOTSTRAP_BUILD_PREFERENCES=cmake mulle-bootstrap build
 ```
 
 
-### My embedded_repoisitories .bootstrap folder is ignored ?
+### My `embedded_repositories` .bootstrap folders are ignored ?
 
 Yes, this is by design. Embedded repositories are not built and therefore
 (should) have no dependencies.
