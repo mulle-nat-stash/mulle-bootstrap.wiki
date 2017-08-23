@@ -25,28 +25,28 @@ Asssume you have an empty folder `dst` and a folder `src` containing a setting. 
 
 #### Copy a generic setting
 
-![1-copy](1-copy.png)
+![1-copy](//raw.githubusercontent.com/wiki/mulle-nat/mulle-bootstrap/copy/1-copy.png)
 
 Just a straight copy of `foo`.
 
 
 #### Copy a matching os-specific setting
 
-![2-copy](2-copy.png)
+![2-copy](//raw.githubusercontent.com/wiki/mulle-nat/mulle-bootstrap/copy/2-copy.png)
 
 Copy `foo.darwin` with extension removed into `dst`.
 
 
 #### Copy a mismatch os-specific setting
 
-![3-copy](3-copy.png)
+![3-copy](//raw.githubusercontent.com/wiki/mulle-nat/mulle-bootstrap/copy/3-copy.png)
 
 Nothing matches for extension `.darwin` or no extension, so nothing is copied.
 
 
 #### Copy from a set of generic and os-specific settings
 
-![4-copy](4-copy.png)
+![4-copy](//raw.githubusercontent.com/wiki/mulle-nat/mulle-bootstrap/copy/4-copy.png)
 
 `foo.darwin` is the best match so it is copied to `dst` as `foo`. The other files are ignored.
 
