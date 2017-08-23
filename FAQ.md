@@ -45,12 +45,6 @@ so choosing `~` or `/tmp` as a build folder is not a great idea.</font>
 echo "you_have/been_warned" > ~/.bootstrap.local/build_foldername
 ```
 
-
-#### I changed something in .bootstrap but nothing happens ?
-
-Try `touch .bootstrap` or say `mulle-bootstrap clean full` and try again.
-
-
 #### What should be put into git ?
 
 Add the `.bootstrap` folder to git:
@@ -71,6 +65,21 @@ dependencies/
 addictions/
 build/.repos/
 stashes/
+```
+
+
+#### I changed something in .bootstrap but nothing happens ?
+
+Try `touch .bootstrap` or say `mulle-bootstrap clean full` and try again.
+
+#### mulle-bootstrap seems totally broken, what now ?
+
+If the configuration is otherwise sane, this should *always* put you back 
+on the right track: 
+
+```
+mulle-bootstrap clean dist
+mulle-bootstrap
 ```
 
 
