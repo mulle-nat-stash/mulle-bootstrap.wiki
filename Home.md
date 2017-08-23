@@ -1,4 +1,7 @@
-Welcome to the mulle-bootstrap wiki!
+Welcome to the mulle-bootstrap wiki! 
+
+This wiki (should) document the newest version of mulle-bootstrap.
+
 ## Topics
 
 [Get dependencies and addictions location from inside CMakeLists.txt](//github.com/mulle-nat/mulle-bootstrap/wiki/Get-dependencies-and-addictions-location-from-inside-CMakeLists.txt)
