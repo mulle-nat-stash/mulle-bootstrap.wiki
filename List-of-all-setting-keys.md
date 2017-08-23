@@ -1,5 +1,3 @@
-# Settings
-
 > <font color="green">**Important: Setting values are delimited by LF.**</font>
 
 1. All files in lowercase are regular settings
