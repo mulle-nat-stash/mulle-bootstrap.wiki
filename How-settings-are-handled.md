@@ -44,7 +44,7 @@ Copy `foo.darwin` with extension removed into `dst`.
 
 #### Copy a mismatch os-specific setting
 
-Assume you are *not* on OS X:
+Assume you are on OS X:
 
 ![3-copy](https://raw.githubusercontent.com/wiki/mulle-nat/mulle-bootstrap/copy/3-copy.png)
 
