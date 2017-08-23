@@ -33,3 +33,18 @@ mulle-bootstrap -s init -n # if not already ...
 mulle-bootstrap settings -r -a embedded_repositories 'git@github.com/mulle-nat/mulle-bootstrap.wiki.git;wiki'
 mulle-bootstrap fetch
 ```
+
+#### Hacking mulle-bootstrap itself
+
+If you want to hack on mulle-bootstrap, I'd recommend to get
+[Sublime Text](//www.sublimetext.com) and [install the linter plugin](//blog.codybunch.com/2016/01/25/Better-Bash-with-Sublime-Linter-and-ShellCheck/) to use [Shellcheck](//www.shellcheck.net). It
+simplifies shell scripting by an order of magnitude.
+
+
+### Links
+
+* [FAQ](FAQ.md)
+* [mulle-bootstrap: A dependency management tool](https://www.mulle-kybernetik.com/weblog/2015/mulle_bootstrap_work_in_progr.html)
+* [mulle-bootstrap: Understanding mulle-bootstrap (I)](https://www.mulle-kybernetik.com/weblog/2016/mulle_bootstrap_how_it_works.html)
+* [mulle-bootstrap: Understanding mulle-bootstrap (II), Recursion](https://www.mulle-kybernetik.com/weblog/2016/mulle_bootstrap_recursion.html)
+
