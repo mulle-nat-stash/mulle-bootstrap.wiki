@@ -14,3 +14,6 @@ This wiki (should) document the newest version of mulle-bootstrap.
 
 [Writing a custom build script](//github.com/mulle-nat/mulle-bootstrap/wiki/Writing-a-build-script)
 
+## Hacking
+
+[Use mulle-bootstrap log and trace functions in your own scripts](//github.com/mulle-nat/mulle-bootstrap/wiki/Using-the-mulle-bootstrap-function-library-in-your-scripts)
