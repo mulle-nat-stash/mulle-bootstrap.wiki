@@ -1,8 +1,6 @@
-# Understanding Settings
+## Setting Types and their search Paths
 
-## Setting Types and Search Paths
-
-There are three different kinds of settings **mulle-bootstrap**.
+There are three different kinds of settings **mulle-bootstrap**. 
 
 ### 1. Config Settings
 
