@@ -5,5 +5,5 @@ Welcome to the mulle-bootstrap wiki!
 
 [Managing your own libraries](//github.com/mulle-nat/mulle-bootstrap/wiki/Managing-your-own-libraries)
 
-[Dealing with third party binaries](//github.com/mulle-nat/mulle-bootstrap/wiki/Managing-your-own-libraries)
+[Dealing with third party binaries](//github.com/mulle-nat/mulle-bootstrap/wiki/Dealing-with-third-party-binaries)
 
