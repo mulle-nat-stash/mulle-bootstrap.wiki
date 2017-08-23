@@ -1,4 +1,4 @@
-## Setting Types and their search Paths
+## Setting Types and their search paths
 
 There are three different kinds of settings **mulle-bootstrap**. 
 
