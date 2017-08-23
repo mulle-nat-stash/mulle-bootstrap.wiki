@@ -35,12 +35,16 @@ Just a straight copy of `foo`.
 
 #### Copy a matching os-specific setting
 
+Assume you are on OS X:
+
 ![2-copy](https://raw.githubusercontent.com/wiki/mulle-nat/mulle-bootstrap/copy/2-copy.png)
 
 Copy `foo.darwin` with extension removed into `dst`.
 
 
 #### Copy a mismatch os-specific setting
+
+Assume you are *not* on OS X:
 
 ![3-copy](https://raw.githubusercontent.com/wiki/mulle-nat/mulle-bootstrap/copy/3-copy.png)
 
