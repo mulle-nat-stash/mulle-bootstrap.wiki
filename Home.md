@@ -6,6 +6,8 @@ This wiki (should) document the newest version of mulle-bootstrap.
 
 * [Managing your own libraries](//github.com/mulle-nat/mulle-bootstrap/wiki/Managing-your-own-libraries)
 * [Dealing with third party binaries](//github.com/mulle-nat/mulle-bootstrap/wiki/Dealing-with-third-party-binaries)
+* [Configure for parallel release and debug builds (and even various SDKs)](https://github.com/mulle-nat/mulle-bootstrap/wiki/Configure-to-have-parallel-release-and-debug-builds-(and-even-various-SDKs))
+
 
 ## Technical Topics
 
@@ -14,16 +16,11 @@ This wiki (should) document the newest version of mulle-bootstrap.
 * [How settings are handled](https://github.com/mulle-nat/mulle-bootstrap/wiki/How-settings-are-handled)
 * [List of all settings](https://github.com/mulle-nat/mulle-bootstrap/wiki/List-of-all-setting-keys)
 
-## Build Topics
-
-* [Writing a custom build script](//github.com/mulle-nat/mulle-bootstrap/wiki/Writing-a-build-script)
-* [Configure for parallel release and debug builds (and even various SDKs)](https://github.com/mulle-nat/mulle-bootstrap/wiki/Configure-to-have-parallel-release-and-debug-builds-(and-even-various-SDKs))
-
-
 ## Hacking
 
 * [Get dependencies and addictions location from inside CMakeLists.txt](//github.com/mulle-nat/mulle-bootstrap/wiki/Get-dependencies-and-addictions-location-from-inside-CMakeLists.txt)
 * [Use mulle-bootstrap log and trace functions in your own scripts](//github.com/mulle-nat/mulle-bootstrap/wiki/Using-the-mulle-bootstrap-function-library-in-your-scripts)
+* [Writing a custom build script](//github.com/mulle-nat/mulle-bootstrap/wiki/Writing-a-build-script)
 
 ## Tips and Tricks
 
