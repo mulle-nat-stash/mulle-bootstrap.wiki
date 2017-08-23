@@ -17,3 +17,14 @@ This wiki (should) document the newest version of mulle-bootstrap.
 ## Hacking
 
 [Use mulle-bootstrap log and trace functions in your own scripts](//github.com/mulle-nat/mulle-bootstrap/wiki/Using-the-mulle-bootstrap-function-library-in-your-scripts)
+
+## Tips and Tricks
+
+#### Get the mulle-bootstrap WIKI as `wiki` in your project 
+
+This will create a local clone only, by not using the -g option with settings:
+
+```
+mulle-bootstrap settings -r -a embedded_repositories 'git@github.com/mulle-nat/mulle-bootstrap.wiki.git;wiki'
+mulle-bootstrap fetch
+```
