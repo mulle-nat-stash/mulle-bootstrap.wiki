@@ -48,7 +48,7 @@ I generally prefer my own libaries to be symlinked, because I can
 then edit them and don't have to commit/push code locally.
 
 So I generally configure for symlinks and put my source code directories
-into the search_path:
+into the `search_path`:
 
 ```
 mulle-bootstrap config symlinks 'YES'
