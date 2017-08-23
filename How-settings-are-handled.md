@@ -70,8 +70,8 @@ Then the scenario reduces to the following table for the operations **inherit** 
 
  dst      | override | inherit
 ----------|----------|------------------
- empty    | copy     | skip
- occupied | copy     | copy
+ empty    | copy     | copy
+ occupied | copy     | skip
 
 
 ## So where do the .build settings actually come from ?
