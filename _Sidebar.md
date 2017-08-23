@@ -1,3 +1,3 @@
-* [COMMANDS](COMMANDS.md)
-* [FAQ](FAQ.md)
-* [Xcode FAQ](XCODE_FAQ.md)
+* [COMMANDS](COMMANDS)
+* [FAQ](FAQ)
+* [Xcode FAQ](XCODE_FAQ)
