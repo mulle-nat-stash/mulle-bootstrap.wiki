@@ -7,6 +7,7 @@ This wiki (should) document the newest version of mulle-bootstrap.
 * [Get dependencies and addictions location from inside CMakeLists.txt](//github.com/mulle-nat/mulle-bootstrap/wiki/Get-dependencies-and-addictions-location-from-inside-CMakeLists.txt)
 * [Managing your own libraries](//github.com/mulle-nat/mulle-bootstrap/wiki/Managing-your-own-libraries)
 * [Dealing with third party binaries](//github.com/mulle-nat/mulle-bootstrap/wiki/Dealing-with-third-party-binaries)
+* [Introduction to the different settings types](https://github.com/mulle-nat/mulle-bootstrap/wiki/Understanding-the-different-setting-types)
 * [How settings are handled](https://github.com/mulle-nat/mulle-bootstrap/wiki/How-settings-are-handled)
 
 
