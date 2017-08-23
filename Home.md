@@ -4,9 +4,9 @@ This wiki (should) document the newest version of mulle-bootstrap.
 
 ## Setup Topics
 
-* [Get dependencies and addictions location from inside CMakeLists.txt](//github.com/mulle-nat/mulle-bootstrap/wiki/Get-dependencies-and-addictions-location-from-inside-CMakeLists.txt)
 * [Managing your own libraries](//github.com/mulle-nat/mulle-bootstrap/wiki/Managing-your-own-libraries)
 * [Dealing with third party binaries](//github.com/mulle-nat/mulle-bootstrap/wiki/Dealing-with-third-party-binaries)
+* [Introduction to the different settings types](https://github.com/mulle-nat/mulle-bootstrap/wiki/Understanding-the-different-setting-types)
 * [How settings are handled](https://github.com/mulle-nat/mulle-bootstrap/wiki/How-settings-are-handled)
 
 
@@ -18,6 +18,7 @@ This wiki (should) document the newest version of mulle-bootstrap.
 
 ## Hacking
 
+* [Get dependencies and addictions location from inside CMakeLists.txt](//github.com/mulle-nat/mulle-bootstrap/wiki/Get-dependencies-and-addictions-location-from-inside-CMakeLists.txt)
 * [Use mulle-bootstrap log and trace functions in your own scripts](//github.com/mulle-nat/mulle-bootstrap/wiki/Using-the-mulle-bootstrap-function-library-in-your-scripts)
 
 ## Tips and Tricks
@@ -27,6 +28,7 @@ This wiki (should) document the newest version of mulle-bootstrap.
 This will create a local clone only, by not using the -g option with settings:
 
 ```
+mulle-bootstrap -s init -n # if not already ...
 mulle-bootstrap settings -r -a embedded_repositories 'git@github.com/mulle-nat/mulle-bootstrap.wiki.git;wiki'
 mulle-bootstrap fetch
 ```
