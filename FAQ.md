@@ -50,7 +50,7 @@ echo "you_have/been_warned" > ~/.bootstrap.local/build_foldername
 
 ### I changed something in .bootstrap but nothing happens ?
 
-Try `touch `.bootstrap` or say `mulle-bootstrap clean full` and try again.
+Try `touch .bootstrap` or say `mulle-bootstrap clean full` and try again.
 
 
 ### What should be put into git ?
