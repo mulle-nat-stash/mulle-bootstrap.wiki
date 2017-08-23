@@ -2,11 +2,15 @@ Welcome to the mulle-bootstrap wiki!
 
 This wiki (should) document the newest version of mulle-bootstrap.
 
-## Topics
+## Setup Topics
 
 [Get dependencies and addictions location from inside CMakeLists.txt](//github.com/mulle-nat/mulle-bootstrap/wiki/Get-dependencies-and-addictions-location-from-inside-CMakeLists.txt)
 
 [Managing your own libraries](//github.com/mulle-nat/mulle-bootstrap/wiki/Managing-your-own-libraries)
 
 [Dealing with third party binaries](//github.com/mulle-nat/mulle-bootstrap/wiki/Dealing-with-third-party-binaries)
+
+## Build Topics
+
+[Writing a custom build script](//github.com/mulle-nat/mulle-bootstrap/wiki/Writing-a-build-script)
 
