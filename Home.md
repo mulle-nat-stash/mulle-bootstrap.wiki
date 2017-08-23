@@ -8,12 +8,13 @@ This wiki (should) document the newest version of mulle-bootstrap.
 * [Managing your own libraries](//github.com/mulle-nat/mulle-bootstrap/wiki/Managing-your-own-libraries)
 * [Dealing with third party binaries](//github.com/mulle-nat/mulle-bootstrap/wiki/Dealing-with-third-party-binaries)
 * [How settings are handled](https://github.com/mulle-nat/mulle-bootstrap/wiki/How-settings-are-handled)
-* [Configure for parallel release and debug builds (and even various SDKs)](https://github.com/mulle-nat/mulle-bootstrap/wiki/Configure-to-have-parallel-release-and-debug-builds-(and-even-various-SDKs))
 
 
 ## Build Topics
 
 [Writing a custom build script](//github.com/mulle-nat/mulle-bootstrap/wiki/Writing-a-build-script)
+* [Configure for parallel release and debug builds (and even various SDKs)](https://github.com/mulle-nat/mulle-bootstrap/wiki/Configure-to-have-parallel-release-and-debug-builds-(and-even-various-SDKs))
+
 
 ## Hacking
 
