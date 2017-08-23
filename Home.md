@@ -12,13 +12,13 @@ This wiki (should) document the newest version of mulle-bootstrap.
 
 ## Build Topics
 
-[Writing a custom build script](//github.com/mulle-nat/mulle-bootstrap/wiki/Writing-a-build-script)
+* [Writing a custom build script](//github.com/mulle-nat/mulle-bootstrap/wiki/Writing-a-build-script)
 * [Configure for parallel release and debug builds (and even various SDKs)](https://github.com/mulle-nat/mulle-bootstrap/wiki/Configure-to-have-parallel-release-and-debug-builds-(and-even-various-SDKs))
 
 
 ## Hacking
 
-[Use mulle-bootstrap log and trace functions in your own scripts](//github.com/mulle-nat/mulle-bootstrap/wiki/Using-the-mulle-bootstrap-function-library-in-your-scripts)
+* [Use mulle-bootstrap log and trace functions in your own scripts](//github.com/mulle-nat/mulle-bootstrap/wiki/Using-the-mulle-bootstrap-function-library-in-your-scripts)
 
 ## Tips and Tricks
 
