@@ -17,36 +17,43 @@ mingw   | MinGW on Windows
 > In these examples it is assumed that you are on "OS X", whose simplified
 > **uname** is `darwin`
 
+## Settings are copied from .bootstrap to .bootstrap.auto
 
-### How copying works
+During the first phase of mulle-bootstrap changes to .bootstrap folders are detected and settings are copied from the various .bootstrap folders into a single .bootstrap.auto folder. This document explains this process in more detail.
 
-Asssume you have an empty folder `dst` and a folder `src` containing a setting. You want to copy a setting from `src` to `dst`.
+### How copying works generally
+
+Asssume you have an empty folder `dst` and a folder `src`, that contains a setting. You want to copy this setting from `src` to `dst`.
 
 
 #### Copy a generic setting
 
-![1-copy](1-copy.png)
+![1-copy](https://raw.githubusercontent.com/wiki/mulle-nat/mulle-bootstrap/copy/1-copy.png)
 
 Just a straight copy of `foo`.
 
 
 #### Copy a matching os-specific setting
 
-![2-copy](2-copy.png)
+Assume you are on OS X:
+
+![2-copy](https://raw.githubusercontent.com/wiki/mulle-nat/mulle-bootstrap/copy/2-copy.png)
 
 Copy `foo.darwin` with extension removed into `dst`.
 
 
 #### Copy a mismatch os-specific setting
 
-![3-copy](3-copy.png)
+Assume you are *not* on OS X:
+
+![3-copy](https://raw.githubusercontent.com/wiki/mulle-nat/mulle-bootstrap/copy/3-copy.png)
 
 Nothing matches for extension `.darwin` or no extension, so nothing is copied.
 
 
 #### Copy from a set of generic and os-specific settings
 
-![4-copy](4-copy.png)
+![4-copy](https://raw.githubusercontent.com/wiki/mulle-nat/mulle-bootstrap/copy/4-copy.png)
 
 `foo.darwin` is the best match so it is copied to `dst` as `foo`. The other files are ignored.
 
@@ -69,9 +76,9 @@ Then the scenario reduces to the following table for the operations **inherit** 
 
 ## So where do the .build settings actually come from ?
 
-Remember that the contents of `.bootstrap.auto` are created by copying `.bootstrap.auto` and `.bootstrap.local`. Then other settings are **inherited** or **overridden** as shown on the pictures. The left diagram shows the order of steps. The right diagram gives a view on the filesystem:
+Remember that the contents of `.bootstrap.auto` are created by copying from `.bootstrap` and `.bootstrap.local`. Then other settings are **inherited** or **overridden** as shown on the pictures. The left diagram shows the order of steps. The right diagram gives a view on the filesystem:
 
-![Settings inheritance chain](5-settings-chain.png)
+![Settings inheritance chain](https://raw.githubusercontent.com/wiki/mulle-nat/mulle-bootstrap/copy/5-settings-chain.png)
 
 
 > #### Stopping the inheritance
@@ -93,7 +100,7 @@ Imagine that you have a more complicated setup, with "Foobie" depending on "Noob
 Each repository contains it's own `Noobie.build` folder. What happens ?
 
 
-![Settings inheritance chain](6-settings-complex.png)
+![Settings inheritance chain](https://raw.githubusercontent.com/wiki/mulle-nat/mulle-bootstrap/copy/6-settings-complex.png)
 
 The `Noobie.build` folders are inherited in reverse order of `repositories`. So "Foobie"(blue) comes first, then "Noobie" (purple). As with "Noobie" the folder name matches the repository name, the inheritance will skips all remaining repositories.
 
