@@ -10,7 +10,7 @@ These are settings that are typically read at the beginning of **mulle-bootstrap
 
 The search path for config variables and how they are stored is shown in the next picture. Assume that you are looking for a config setting "Tweak" (notice the capitalization):
 
-![Config Setting](config-search.png)
+![Config Setting](https://raw.githubusercontent.com/wiki/mulle-nat/mulle-bootstrap/settings/config-search.png)
 
 First "Tweak" is transformed to "TWEAK" then `MULLE_BOOTSTRAP_` is prepended and the resulting string is searched in the environment. It would match and therefore return it's value `1848`.
 
@@ -24,7 +24,7 @@ If nothing is found, a built-in default is used.
 
 During all operatios execept **mulle-bootstrap build**, **mulle-bootstrap** will consult only roots settings, which reside in the `.bootstrap.auto` folder at top level. Assume that you are looking for a fetch setting "Foo":
 
-![Fetch Setting](fetch-search.png)
+![Fetch Setting](https://raw.githubusercontent.com/wiki/mulle-nat/mulle-bootstrap/settings/fetch-search.png)
 
 If nothing is found, a built-in default is used.
 
@@ -32,9 +32,12 @@ If nothing is found, a built-in default is used.
 
 Build settings are consulted exclusively during **mulle-bootstrap build**. Assume that you are looking for a build setting "Foo" during the build of a repository "Noobie":
 
-![Build Setting](build-search.png)
+![Build Setting](https://raw.githubusercontent.com/wiki/mulle-nat/mulle-bootstrap/settings/build-search.png)
 
 If nothing is found, a built in default is used.
 
 
+### 4. Expansion Settings
+
+Expansion settings are like environment variables for root settings.
 
