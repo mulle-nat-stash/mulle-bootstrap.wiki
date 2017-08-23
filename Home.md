@@ -8,7 +8,7 @@ This wiki (should) document the newest version of mulle-bootstrap.
 * [Dealing with third party binaries](//github.com/mulle-nat/mulle-bootstrap/wiki/Dealing-with-third-party-binaries)
 * [Introduction to the different settings types](https://github.com/mulle-nat/mulle-bootstrap/wiki/Understanding-the-different-setting-types)
 * [How settings are handled](https://github.com/mulle-nat/mulle-bootstrap/wiki/How-settings-are-handled)
-
+* [List of all settings](https://github.com/mulle-nat/mulle-bootstrap/wiki/List-of-all-setting-keys)
 
 ## Build Topics
 
