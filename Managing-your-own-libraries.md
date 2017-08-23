@@ -6,7 +6,7 @@ Here is how you can deal with that.
 #### You are not sharing your own library ever 
 
 If you are not sharing your own library, you logically can't share the whole
-project. So an abolute URL is OK.
+project. So an abolute file URL is OK.
 
 Add the absolute URL to your repositories:
 
@@ -19,6 +19,14 @@ If it is not a git repository, you must use a symlink:
 ```
 mulle-bootstrap settings -g -r -a repositories /home/nat/src/project;;;;symlink
 ```
+
+> Hint: You can also use expansion variables here to make the absolute paths somewhat
+> more palatable.
+>
+> ```
+> mulle-bootstrap settings -g -r -a repositories '${SOURCE_HOME}/project'
+> mulle-bootstrap expansion SOURCE_HOME "/home/nat/src"
+> ```
 
 #### You are or will be sharing your own library
 
